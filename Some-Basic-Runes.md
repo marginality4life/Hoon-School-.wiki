@@ -23,5 +23,5 @@
 * **^ ket** (Casts) Runes that let us adjust types without violating type constraints.
 * **$ buc** (Structures) Runes used for defining custom types.
 * **; mic** (Make) Miscellaneous useful macros.
-* ** ~ sig** (Hints) Runes that use Nock 11 to pass non-semantic info to the interpreter.
+* **~ sig** (Hints) Runes that use Nock 11 to pass non-semantic info to the interpreter.
 * **--, ==** (Terminators) Runes used to terminate expressions.
