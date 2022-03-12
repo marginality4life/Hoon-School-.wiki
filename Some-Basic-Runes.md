@@ -4,5 +4,5 @@
 * =/  pin a name (naming a variable) 
 * ?:  make a decision
 
-noun = atom or cell
-rune = verb
+* noun = atom or cell
+* rune = verb
