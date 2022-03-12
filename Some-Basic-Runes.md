@@ -1,6 +1,8 @@
-%-  Apply a function (gate)
-^-  enforce a representation (empty is @, or @ud @ub @ux @p @rs) 
-:=  make a cell (pair) 
-=/  pin a name (naming a variable) 
+* %-  Apply a function (gate)
+* ^-  enforce a representation (empty is @, or @ud @ub @ux @p @rs) 
+* :=  make a cell (pair) 
+* =/  pin a name (naming a variable) 
+* ?:  make a decision
 
-Cells, atoms, nouns, runes as verbs.
+noun = atom or cell
+rune = verb
