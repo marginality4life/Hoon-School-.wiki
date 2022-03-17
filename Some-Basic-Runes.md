@@ -3,6 +3,7 @@
 * := 1 2  make a cell (pair) 
 * =/ 1 2 3  pin a name (naming a variable) 
 * ?: 1 2 3  make a decision
+* |= gate, creates a function
 
 
 ### DataTypes
