@@ -15,6 +15,8 @@
 
 * **- hep**
 * **/ fez**
+* *** tar**
+* **$ buk**
 * **. dot** (Nock) Runes used for carrying out Nock operations in Hoon.
 * **! zap** (wild) Wildcard category. Expressions that don't fit anywhere else go here.
 * **= tis** (Subject Modification) Runes used to modify the subject.
